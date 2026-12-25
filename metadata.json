@@ -1,0 +1,6 @@
+{
+  "name": "Mercury Shop",
+  "description": "Full E-Commerce System (Mobile App & Web Admin Panel)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

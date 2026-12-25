@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "916588011975",
+    "project_id": "mercury-shop-ff4a0",
+    "storage_bucket": "mercury-shop-ff4a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:916588011975:android:42332bb1b4cd58c910b9e2",
+        "android_client_info": {
+          "package_name": "com.mercury.shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqGF3-2OiS4-7frOcQewGNGaLVKu-idoA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

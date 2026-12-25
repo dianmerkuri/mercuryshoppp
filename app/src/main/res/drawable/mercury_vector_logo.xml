@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Winged shield representing speed and classic Mercury deity elements -->
+    <!-- Left Wing in MercuryRed #DC2626 -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M3,8 C4.5,8 7,10 8,11.5 C7,11.5 5.5,10.5 4,10 C5.5,11.5 7.5,13 8.5,14 C6.5,13.5 5,12 4.5,11.5 C5.5,13.5 7,15.5 8,16 C6,15.5 5,14 4,13 C5,15.5 6.5,17.5 8.5,18 C7.5,17.5 6.5,16.5 5.5,15" />
+
+    <!-- Right Wing in MercuryRed #DC2626 -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M21,8 C19.5,8 17,10 16,11.5 C17,11.5 18.5,10.5 20,10 C18.5,11.5 16.5,13 15.5,14 C17.5,13.5 19,12 19.5,11.5 C18.5,13.5 17,15.5 16,16 C18,15.5 19,14 20,13 C19,15.5 17.5,17.5 15.5,18 C16.5,17.5 17.5,16.5 18.5,15" />
+
+    <!-- Centered modern shopping bag shield in Slate-900 #0F172A -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M12,4 C10.34,4 9,5.34 9,7 H15 C15,5.34 13.66,4 12,4 Z M16,7 H8 C6.9,7 6,7.9 6,9 V18 C6,19.1 6.9,20 8,20 H16 C17.1,20 18,19.1 18,18 V9 C18,7.9 17.1,7 16,7 Z" />
+
+    <!-- Pure gold #FFC107 premium inner chevron M insignia -->
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M10,12 L12,15 L14,12" />
+</vector>
